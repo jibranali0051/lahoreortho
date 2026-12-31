@@ -32,7 +32,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .brand svg{width:28px;flex:none;color:var(--teal)}
 .top nav{display:flex;gap:4px}.top nav a{color:var(--soft);text-decoration:none;font-size:15px;padding:10px 14px;border-radius:99px}.top nav a:hover{color:var(--bone);background:rgba(126,211,209,.1)}
 
-.stage{position:relative}
+.stage{position:relative;overflow-anchor:none}
 .film{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 70% at 72% 46%,#14304a 0,#0b1b2d 48%,var(--film) 100%)}
 .film canvas,.film .poster{position:absolute;inset:0;width:100%;height:100%}
 .film .poster{object-fit:cover;object-position:72% 40%;mix-blend-mode:screen;transition:opacity .4s}
@@ -74,7 +74,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .play i{position:absolute;inset:auto 0 0;height:2px;background:var(--rule)}.play i::after{content:"";position:absolute;inset:0;background:var(--pain);transform:scaleX(0);transform-origin:0 0}
 .play .past i::after,.play .now i::after{transform:none}.play .run i::after{animation:fill var(--hold) linear}
 @keyframes fill{from{transform:scaleX(0)}}
-.pause{border:0;background:none;color:var(--teal);padding:12px 0;font-size:16px}
 .facts2 li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:18px;line-height:1.4}.facts2 li:last-child{border:0}
 .where .actions{margin-top:18px}.fine{font-size:15px;margin-top:18px}
 .caption{position:absolute;z-index:3;right:var(--pad);bottom:44px;width:min(44vw,620px);text-align:center;color:var(--bone);font:500 clamp(20px,1.9vw,28px)/1.25 "Red Hat Display",sans-serif;letter-spacing:-.02em;opacity:0;pointer-events:none}.caption span{display:inline-block;background:rgba(7,16,29,.78);border-radius:99px;padding:12px 26px}
@@ -171,3 +170,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 
 @media (max-width:560px){.list{grid-template-columns:minmax(0,1fr);gap:36px}}
 @media (min-width:901px) and (max-height:800px){.stage section{padding-top:96px}.tp{min-height:206px}.play button{padding:9px 0 11px;font-size:17px}.where h2.name{font-size:38px}.tabs{margin-top:14px}h1{font-size:clamp(48px,6vw,88px)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.where h2.q{font-size:clamp(28px,2.9vw,42px);line-height:1.08;letter-spacing:-.03em}
+.prog{display:flex;gap:6px;margin:4px 0 24px}.prog i{height:4px;flex:1;max-width:52px;border-radius:4px;background:var(--rule)}.prog .d{background:var(--teal)}.prog .c{background:var(--bone)}
+.feels .picked{background:var(--pain);border-color:var(--pain);color:var(--pain-ink);font-weight:500}.feels .picked:hover{background:var(--pain)}
+.flags{margin:24px 0 26px}.flags button{width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);background:none;padding:15px 0;font-size:18px;line-height:1.4}.flags button:hover{color:var(--pain);border-color:var(--pain)}
+.stop{background:var(--pain);color:var(--pain-ink);border-radius:28px;padding:34px}.stop p{color:inherit;margin-top:16px;font-size:18px}.stop .btn{background:var(--pain-ink);border-color:var(--pain-ink);color:#fff}
+.why{margin-top:14px;font-size:17px;line-height:1.5}.why q{color:var(--bone)}
+.where .tp{min-height:0}
+.also{display:grid;gap:2px;margin-top:10px}.also button{border:0;background:none;text-align:left;padding:9px 0;color:var(--soft)}.also b{color:var(--teal);font-weight:500;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+@media (max-width:900px){.feels{gap:8px;margin-top:20px}.feels button{padding:15px 18px;font-size:17px}.prog{margin-bottom:16px}.where h2.q{font-size:27px}.flags{margin-top:14px}.stop{padding:26px}}
+@media (min-width:901px) and (max-height:800px){.feels button{padding:13px 20px;font-size:17px}.flags button{padding:11px 0;font-size:17px}.why{font-size:16px}.facts2 li{padding:10px 0;font-size:17px}.where .actions{margin-top:12px}.fine{margin-top:10px}.back{margin-bottom:2px;padding:6px 0}}
