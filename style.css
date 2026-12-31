@@ -49,7 +49,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .facts i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#5f7690;margin-right:9px}.open i{background:#74e0a5;animation:live 2.4s infinite}
 @keyframes live{0%{box-shadow:0 0 0 0 rgba(116,224,165,.5)}70%,100%{box-shadow:0 0 0 9px rgba(116,224,165,0)}}
 
-.where{align-items:center}
+.where{align-items:center;scroll-margin-top:-92px}
 .where .copy{width:min(100%,540px)}
 .where .copy.in>*{animation:in .5s cubic-bezier(.2,.7,.2,1) both}
 @keyframes in{from{opacity:0;transform:translateX(-14px)}}
