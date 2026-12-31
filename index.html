@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lahore Orthopaedic n Spine Care</title>
+<meta name="claude:search" content="Dark one-page website for Lahore Orthopaedic n Spine Care, an orthopaedic clinic in Lahore. An X-ray style 3D skeleton lights up the body area a visitor picks, with services, recovery steps, FAQs, booking form and location.">
+<meta name="description" content="Orthopaedic, spine and joint care in Lahore. Evening OPD Monday to Saturday, 5 to 9 PM, at ICLD Dental Hospital. Book on WhatsApp or call 0309 2333040.">
+<meta name="theme-color" content="#07101d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lahore Orthopaedic n Spine Care">
+<meta property="og:description" content="Restoring movement, relieving pain. Evening OPD Monday to Saturday, 5 to 9 PM, ICLD Dental Hospital, Lahore.">
+<meta property="og:image" content="https://jibranali0051.github.io/lahoreortho/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="red-hat-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalClinic","name":"Lahore Orthopaedic n Spine Care","slogan":"Restoring Movement, Relieving Pain","medicalSpecialty":"Orthopedic","telephone":"+923092333040","address":{"@type":"PostalAddress","streetAddress":"ICLD Dental Hospital","addressLocality":"Lahore","addressCountry":"PK"},"geo":{"@type":"GeoCoordinates","latitude":31.5030476,"longitude":74.3324782},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:00","closes":"21:00"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top">
+  <a class="brand" href="#main" aria-label="Lahore Orthopaedic n Spine Care, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M12.5 4.5h9M10 10.2h10.5M9.500 15.900h11M11 21.600h11M14 27.300h9.500"/></g></svg>
+    <span>Lahore Orthopaedic <span class="nb">n Spine Care</span></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#where">Where it hurts</a>
+    <a href="#services">Services</a>
+    <a href="#path">Your recovery</a>
+    <a href="#location">Location</a>
+  </nav>
+  <a class="btn small" href="#book">Book a visit</a>
+</header>
+
+<main id="main">
+  <div class="stage" id="stage">
+    <div class="film" aria-hidden="true">
+      <img class="poster" src="poster.webp" alt="" width="1600" height="1000">
+      <canvas id="film"></canvas>
+      <div class="pins" id="pins"></div>
+    </div>
+
+    <section class="hero">
+      <div class="copy">
+        <h1>Restoring movement, relieving pain</h1>
+        <p class="lede">Orthopaedic, spine and joint care in Lahore. You get a clear diagnosis first, then a treatment plan made for you, with or without surgery.</p>
+        <div class="actions">
+          <a class="btn" href="#book">Book a visit</a>
+          <a class="btn line" href="tel:+923092333040">Call 0309 2333040</a>
+        </div>
+        <p class="status" id="status"><i></i><span>OPD Monday to Saturday, 5:00 to 9:00 PM</span></p>
+      </div>
+    </section>
+
+    <section class="where" id="where" aria-labelledby="where-h">
+      <div class="copy">
+        <h2 id="where-h">Where does it hurt?</h2>
+        <div class="areas" id="areas" role="group" aria-label="Choose an area of the body"></div>
+        <div class="answer" id="answer" aria-live="polite">
+          <p class="hint">Choose an area to see how we treat it.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="services band" id="services" aria-labelledby="services-h">
+    <div class="wrap split">
+      <div class="stick">
+        <h2 id="services-h">What we treat</h2>
+        <p>Diagnosis and recovery plans to bring back everyday comfort and mobility.</p>
+      </div>
+      <ul class="list" id="list">
+        <li><h3>Spine and disc care</h3><p>Focused evaluation for lumbar disc herniation, nerve compression, cervical spondylosis and chronic lower back pain. Non-surgical and surgical options.</p><a href="#book" data-c="Spine and back pain, sciatica">Book a spine consult</a></li>
+        <li><h3>Knee and joint preservation</h3><p>Care for osteoarthritis, stiffness and ligament problems: structured non-surgical management, targeted joint injections, and joint replacement planning when it is needed.</p><a href="#book" data-c="Knee and joint pain">Book a joint consult</a></li>
+        <li><h3>Fracture and trauma care</h3><p>Prompt assessment, casting, fixation and follow-up X-ray review for upper and lower limb fractures.</p><a href="#book" data-c="Fracture or trauma follow-up">Book a fracture review</a></li>
+        <li><h3>Shoulder and upper limb</h3><p>Targeted care for frozen shoulder, rotator cuff impingement, tennis elbow, and nerve entrapment in the wrist such as carpal tunnel.</p><a href="#book" data-c="Shoulder and upper limb">Book a shoulder or arm visit</a></li>
+        <li><h3>Sports and mobility rehab</h3><p>Guided recovery for rotator cuff strain and ankle sprains, and strength work after an operation.</p><a href="#book" data-c="General orthopaedic consultation">Book a rehab visit</a></li>
+        <li><h3>Children’s orthopaedics</h3><p>Gentle assessment of posture, bow legs, flat feet, walking pattern and growth-plate fractures in children and teens.</p><a href="#book" data-c="Children’s orthopaedics">Book for a child</a></li>
+        <li><h3>Arthritis and pain relief</h3><p>Long-term plans for hip, knee and spine arthritis that combine lifestyle guidance with targeted joint injections.</p><a href="#book" data-c="Knee and joint pain">Book an arthritis visit</a></li>
+        <li><h3>Rehab after surgery</h3><p>Wound care, bracing and step-by-step follow-up after spine decompression, hip fixation or knee replacement, until you are walking safely.</p><a href="#book" data-c="General orthopaedic consultation">Book a follow-up</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="path" id="path" aria-labelledby="path-h">
+    <div class="wrap">
+      <h2 id="path-h">Your recovery, step by step</h2>
+      <ol class="steps">
+        <li><img src="film-spine.webp" alt="" loading="lazy" width="800" height="600"><b>Day 1</b><h3>Diagnosis and scan review</h3><p>We check how you move and go through your X-rays and MRI with you, so you understand the cause of the pain.</p></li>
+        <li><img src="film-knee.webp" alt="" loading="lazy" width="800" height="600"><b>Weeks 1 to 4</b><h3>Treatment without surgery first</h3><p>Most spine and joint conditions improve with medication, posture correction and guided physiotherapy before surgery is considered.</p></li>
+        <li><img src="film-walk.webp" alt="" loading="lazy" width="800" height="600"><b>After that</b><h3>Follow-up until you are moving well</h3><p>Clear milestones and WhatsApp check-ins help you return safely to work, prayer and daily walking.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="when band" aria-labelledby="when-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="when-h">When to come in</h2>
+        <p>Early evaluation helps prevent long-term joint or nerve strain. Come and see us if you have:</p>
+        <ul class="signs">
+          <li>Lower back or neck pain that does not go away</li>
+          <li>Pain or numbness running down the leg (sciatica)</li>
+          <li>A swollen knee, or pain climbing stairs</li>
+          <li>Stiffness after a fracture, or a fracture that needs follow-up</li>
+        </ul>
+      </div>
+      <div class="faq">
+        <h2>Before your visit</h2>
+        <details open><summary>Should I bring my X-rays or MRI reports?</summary><p>Yes. Bring any recent X-rays, MRI films, blood tests or prescriptions, so we can assess you accurately on the first visit.</p></details>
+        <details><summary>Does a slipped disc always need surgery?</summary><p>No. Most disc and sciatica cases improve with medication, guided rehab and other non-surgical care.</p></details>
+        <details><summary>How do I book or reschedule?</summary><p>Send the booking form below or call <a href="tel:+923092333040">0309 2333040</a>. Reception confirms evening slots between 5:00 and 9:00 PM.</p></details>
+        <details><summary>Is there wheelchair access?</summary><p>Yes. ICLD Dental Hospital has ground-floor drop-off, wheelchair access and patient parking outside the OPD.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="book-h">Book an evening visit</h2>
+        <p>Fill this in and WhatsApp opens with your request written out. Press send there, and reception will confirm your time.</p>
+        <dl class="hours">
+          <div><dt>Monday to Saturday</dt><dd>5:00 to 9:00 PM</dd></div>
+          <div><dt>Sunday</dt><dd>Emergencies, by phone</dd></div>
+          <div><dt>Reception</dt><dd><a href="tel:+923092333040">0309 2333040</a></dd></div>
+        </dl>
+      </div>
+      <form id="form" novalidate>
+        <label>Patient’s full name<input name="name" autocomplete="name" required></label>
+        <p class="err" id="e-name" hidden>Enter the patient’s name.</p>
+        <label>Phone or WhatsApp number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0300 1234567" required></label>
+        <p class="err" id="e-phone" hidden>Enter a phone number with its code, for example 0300 1234567.</p>
+        <label>What is the problem?<select name="concern">
+          <option>Spine and back pain, sciatica</option><option>Knee and joint pain</option><option>Shoulder and upper limb</option><option>Fracture or trauma follow-up</option><option>Children’s orthopaedics</option><option>General orthopaedic consultation</option></select></label>
+        <label>Preferred evening<select name="day"><option>Next available slot</option><option>Monday to Wednesday</option><option>Thursday to Saturday</option></select></label>
+        <button class="btn" type="submit">Continue in WhatsApp</button>
+        <p class="done" id="done" role="status" hidden>WhatsApp should now be open with your request. Press send there to finish. If it did not open, call <a href="tel:+923092333040">0309 2333040</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="location" id="location" aria-labelledby="loc-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="loc-h">ICLD Dental Hospital, Lahore</h2>
+        <p>The clinic runs in the evening OPD. Patient access is on the ground floor, with a wheelchair-friendly entrance and drop-off, and patient parking outside the OPD.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=31.5030476%2C74.3324782" id="dir" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn line" href="tel:+923092333040">Call the clinic</a>
+        </div>
+      </div>
+      <div class="map"><iframe title="Map showing ICLD Dental Hospital, Lahore" loading="lazy" src="https://www.google.com/maps?q=31.5030476,74.3324782&amp;z=16&amp;output=embed"></iframe></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Lahore Orthopaedic n Spine Care<br>ICLD Dental Hospital, Lahore<br><a href="tel:+923092333040">0309 2333040</a></p>
+    <p class="credit">This site gives general information and does not replace a consultation.<br>Skeleton model adapted from BodyParts3D, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en" rel="noopener">CC Attribution-Share Alike 2.1 Japan</a>. <a href="skeleton.bin" download>Adapted model file</a>, same licence.</p>
+  </div>
+</footer>
+
+<div class="dock"><a href="tel:+923092333040">Call</a><a href="#book">Book a visit</a></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
