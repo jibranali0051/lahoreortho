@@ -114,3 +114,5 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 
   footer{padding-bottom:120px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.lede strong{color:var(--bone);font-weight:600}
